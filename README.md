@@ -67,8 +67,5 @@ The Raspberry Pi Zero W is a small, cheap, low power computer that has built-in 
 The biggest challenge I have faced so far has been the constraint of the actual Pi hardware which led me to research programs that I feel wouldn't bog down the performance of the Pi. in the first version of the project, I also run into thermal throttling, which hurt the stream quality. To fix this, I made the camera turn on only when someone is viewing the dashboard and turn off when no one is, which reduces the heat load on the Pi.
 
 **What I learned**
--SSH
--running a Node.js server
--how video streaming works
--networking with Tailscale.
+SSH, running a Node.js server, how video streaming works, and networking with Tailscale.
 
