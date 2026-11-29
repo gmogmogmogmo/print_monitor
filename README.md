@@ -4,8 +4,9 @@ A small, low-cost monitor for keeping an eye on your 3D prints remotely.
 in progress
 **Planned features:** 
 - View all the details of the current print on the dashboard
-- Use AI to detect when a print has failed
-- Send notifications for the status of the print
+- Use AI to detect when a print has failed automatically 
+- Send status updates of the print
+- A way to kill printing once it has failed
 ## Features 
 - Live camera view of the printer through a custom web dashboard
 - Camera turns on automatically when someone views the stream and turns off when there is no viewers.
@@ -46,15 +47,28 @@ sudo tailscale up
 Follow the link it prints to log in. Install Tailscale on the device you plan to use to remotely view the stream (phone/laptop), using the same account.
 
 ### 4. Install and run the dashboard 
-sudo apt install nodejs npm git
-git clone https://github.com/gmogmogmogmo/print_monitor.git
-cd print_monitor
-npm install
-node server.js
+-sudo apt install nodejs npm git
+-git clone https://github.com/gmogmogmogmo/print_monitor.git
+-cd print_monitor
+-npm install
+-node server.js
 
 ### 5. Open the dashboard 
 On any device signed into Tailscale, go to:
 `http://<pi-tailscale-ip>:<port>`
 ## Reflection
 **Why build this?**
+I wanted a way to view my prints away from my computer. As you may know some prints can take more than full day, I didn't want to waste filament on a print that is unusable.
+
+**What I used and why**
+The Raspberry Pi Zero W is a small, cheap, low power computer that has built-in Wi-Fi, which was essential to make this project work. It was also something that I had lying around. I chose uStreamer because it's lightweight enough to stream video on the Pi Zero's limited hardware. In order to gain remote access from anywhere I used tailscale because it, too, was lightweight which I knew was important in order to keep the stream from slowing down. On top of that, the setup was very easy. 
+
+**Challenges**
+The biggest challenge I have faced so far has been the constraint of the actual Pi hardware which led me to research programs that I feel wouldn't bog down the performance of the Pi. in the first version of the project, I also run into thermal throttling, which hurt the stream quality. To fix this, I made the camera turn on only when someone is viewing the dashboard and turn off when no one is, which reduces the heat load on the Pi.
+
+**What I learned**
+-SSH
+-running a Node.js server
+-how video streaming works
+-networking with Tailscale.
 
