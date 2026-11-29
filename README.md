@@ -1,7 +1,6 @@
 # 3D Printer monitor
 A small, low-cost monitor for keeping an eye on your 3D prints remotely.
-## Project Status
-in progress
+## Project Status (in progress)
 **Planned features:** 
 - View all the details of the current print on the dashboard
 - Use AI to detect when a print has failed automatically 
