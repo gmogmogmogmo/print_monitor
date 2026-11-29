@@ -1,4 +1,4 @@
-# 3D Printer monitor using a Raspberry Pi Zero W 
+# 3D Printer monitor
 A small, low-cost monitor for keeping an eye on your 3D prints remotely.
 ## Project Status
 in progress
