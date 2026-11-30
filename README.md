@@ -25,7 +25,6 @@ A small, low-cost monitor for keeping an eye on your 3D prints remotely.
 - **Camera:** The USB   webcam connects to the Pi's micro USB data port through an OTG adapter
 - **Mounting:** The Pi and Webcam are both mounted to the frame of the 3d printer angled above the print bed
 - **Power:** The Pi is powered directly by a 5v micro-USB supply that is plugged into a wall outlet into the onboard PWR port.
-  <img width="4284" height="5712" alt="IMG_6486" src="https://github.com/user-attachments/assets/588fa714-f690-4c2b-9712-9d60c5a4df01" />
   <img width="4284" height="5712" alt="IMG_6485" src="https://github.com/user-attachments/assets/4acbc83f-cf90-4f6f-9cf1-529f63baf513" />
   <img width="4284" height="5712" alt="IMG_6489" src="https://github.com/user-attachments/assets/098e410a-9f26-408e-87b2-203ae9b81a87" />
   <img width="4284" height="5712" alt="IMG_6486(1)" src="https://github.com/user-attachments/assets/827f360b-026e-4e65-ba68-c30be69bbbee" />
