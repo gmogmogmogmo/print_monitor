@@ -34,12 +34,8 @@ A small, low-cost monitor for keeping an eye on your 3D prints remotely.
 ## How It Works
 <img width="947" height="127" alt="image" src="https://github.com/user-attachments/assets/ffe76b2f-ba73-4895-a9bd-33b90232796e" />
 
-## Photos
+## Demo
 
-### Dashboard
-<img width="1276" height="1348" alt="dashboard screenshot " src="https://github.com/user-attachments/assets/f7b64a11-8300-45f8-803b-86530efeecbe" />
-
-### Video stream
 https://github.com/user-attachments/assets/d78961fe-d903-44bd-853f-339c0c83f3a3
 
 
