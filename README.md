@@ -1,4 +1,4 @@
-# 3D Printer monitor
+# 3D Printer Monitor
 A small, low-cost monitor for keeping an eye on your 3D prints remotely.
 ## Project Status (in progress)
 **Planned features:** 
